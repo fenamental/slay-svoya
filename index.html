@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <title>САМПОРАБ — локальная премия 2026</title>
+  <meta name="description" content="САМПОРАБ — локальная премия сообщества. Выбирай лучших в десяти номинациях: от SAMPORAB KING и QUEEN до завоза и мема года.">
+  <meta property="og:title" content="САМПОРАБ — локальная премия 2026">
+  <meta property="og:description" content="Поддержи любимых стримеров. Голосуй за лучших в каждой номинации. Фото, видео, треки и онлайн-подсчёт голосов.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fenamental.github.io/slay-svoya/">
+  <meta property="og:image" content="https://fenamental.github.io/slay-svoya/assets/img/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://fenamental.github.io/slay-svoya/assets/img/og-preview.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#nominations">Перейти к номинациям</a>
+
+  <!-- ======================= ШАПКА ======================= -->
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <nav class="site-header__nav" aria-label="Основная навигация">
+        <a href="#about" class="site-header__nav-link" data-nav-link>О премии</a>
+        <a href="#nominations" class="site-header__nav-link" data-nav-link>Номинации</a>
+        <a href="#faq" class="site-header__nav-link" data-nav-link>Вопрос-ответ</a>
+      </nav>
+
+      <a href="#top" class="brand-logo site-header__logo" aria-label="САМПОРАБ — на главную">
+        <span class="brand-logo__word">САМПОРАБ</span>
+        <span class="brand-logo__dot" aria-hidden="true"></span>
+      </a>
+
+      <div class="site-header__aside">
+        <a class="site-header__link site-header__link--channel" data-link="telegram" href="https://t.me/samporab" target="_blank" rel="noopener noreferrer">Телеграм канал</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-controls="mobileMenu" aria-expanded="false" data-burger>
+          <span class="burger__bar"></span>
+          <span class="burger__bar"></span>
+          <span class="burger__bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" data-mobile-menu hidden>
+      <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+        <a href="#about" class="mobile-menu__link" data-mobile-link>О премии</a>
+        <a href="#nominations" class="mobile-menu__link" data-mobile-link>Номинации</a>
+        <a href="#faq" class="mobile-menu__link" data-mobile-link>Вопрос-ответ</a>
+      </nav>
+      <button class="gem-button mobile-menu__ticket" type="button" data-ticket>
+        <span class="gem-button__text">Купить билет</span>
+      </button>
+      <div class="mobile-menu__footer">
+        <a class="mobile-menu__channel" data-link="telegram" href="https://t.me/samporab" target="_blank" rel="noopener noreferrer">Телеграм канал</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+
+    <!-- ======================= НОМИНАЦИИ ======================= -->
+    <section class="nominations" id="nominations" aria-label="Номинации премии">
+      <div class="nominations__decor" aria-hidden="true">
+        <div class="decor-rock decor-rock--right"></div>
+        <div class="decor-glow decor-glow--left"></div>
+        <div class="decor-glow decor-glow--right"></div>
+      </div>
+
+      <p class="nominations__lead" data-reveal>Поддержи любимых стримеров. Голосуй за лучших в каждой номинации</p>
+
+      <!-- Топ-2 номинации: крупные карточки -->
+      <div class="nominations__featured" id="featuredGrid"></div>
+
+      <!-- Первые три обычные номинации -->
+      <div class="nominations__grid" id="primaryGrid"></div>
+
+      <div class="nominations__more">
+        <h2 class="nominations__more-title text-gradient" data-reveal>Больше номинаций</h2>
+        <div class="nominations__grid" id="moreGrid"></div>
+      </div>
+    </section>
+
+    <!-- ======================= О ПРЕМИИ ======================= -->
+    <section class="about" id="about" aria-labelledby="aboutTitle">
+      <div class="about__inner">
+        <p class="section-kicker" data-reveal>Локальная премия сообщества</p>
+        <h2 class="section-title text-gradient" id="aboutTitle" data-reveal>О премии</h2>
+        <p class="about__lead" data-reveal>
+          «САМПОРАБ» — домашняя премия для своих. Здесь мы без пафоса и жюри выбираем лучших
+          в САМПОРАБЕ: короля и королеву, героев Доты, главные мемы, треки, курьеров и завозы года.
+          Видео и треки можно посмотреть и послушать прямо на сайте, а голоса считаются онлайн.
+        </p>
+
+        <div class="about__cards">
+          <article class="about-card" data-reveal>
+            <span class="about-card__num text-gradient">10</span>
+            <h3 class="about-card__title">номинаций</h3>
+            <p class="about-card__text">От SAMPORAB KING и QUEEN до трека, курьера и завоза года.</p>
+          </article>
+          <article class="about-card" data-reveal="2">
+            <span class="about-card__num text-gradient">1</span>
+            <h3 class="about-card__title">голос</h3>
+            <p class="about-card__text">В каждой номинации — только один участник. Но выбор можно менять.</p>
+          </article>
+          <article class="about-card" data-reveal="3">
+            <span class="about-card__num text-gradient">∞</span>
+            <h3 class="about-card__title">вайба</h3>
+            <p class="about-card__text">Голосуй, передумывай и возвращайся — двери всегда открыты.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ВОПРОС-ОТВЕТ ======================= -->
+    <section class="faq" id="faq" aria-labelledby="faqTitle">
+      <div class="faq__inner">
+        <p class="section-kicker" data-reveal>Коротко о главном</p>
+        <h2 class="section-title text-gradient" id="faqTitle" data-reveal>Вопрос-ответ</h2>
+
+        <div class="faq__list" data-faq>
+          <div class="faq__item">
+            <button class="faq__question" type="button" aria-expanded="false" aria-controls="faqPanel1" id="faqQuestion1">
+              <span class="faq__question-text">Как проголосовать?</span>
+              <img class="faq__star" src="assets/img/ui/close-star.webp" alt="" width="48" height="48" aria-hidden="true">
+            </button>
+            <div class="faq__panel" id="faqPanel1" role="region" aria-labelledby="faqQuestion1">
+              <div class="faq__answer">
+                <p>Выбери номинацию, нажми «Выбрать» и отметь участника в открывшемся окне. В «Завозе года» можно сразу посмотреть видео, а в «Треке года» — послушать песню. Голос сразу попадёт в общий подсчёт.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" type="button" aria-expanded="false" aria-controls="faqPanel2" id="faqQuestion2">
+              <span class="faq__question-text">Можно ли изменить выбор?</span>
+              <img class="faq__star" src="assets/img/ui/close-star.webp" alt="" width="48" height="48" aria-hidden="true">
+            </button>
+            <div class="faq__panel" id="faqPanel2" role="region" aria-labelledby="faqQuestion2">
+              <div class="faq__answer">
+                <p>Конечно. Нажми «Изменить выбор» в номинации, выбери другого участника или нажми «Отменить выбор», чтобы оставить номинацию пустой. Прежний голос при этом автоматически отнимется, а новый прибавится.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" type="button" aria-expanded="false" aria-controls="faqPanel3" id="faqQuestion3">
+              <span class="faq__question-text">Где сохраняются мои голоса?</span>
+              <img class="faq__star" src="assets/img/ui/close-star.webp" alt="" width="48" height="48" aria-hidden="true">
+            </button>
+            <div class="faq__panel" id="faqPanel3" role="region" aria-labelledby="faqQuestion3">
+              <div class="faq__answer">
+                <p>Твой выбор запоминается в этом браузере, а сам голос учитывается в общем онлайн-подсчёте. Поэтому с другого устройства или браузера можно проголосовать ещё раз — но не жульничай :)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" type="button" aria-expanded="false" aria-controls="faqPanel4" id="faqQuestion4">
+              <span class="faq__question-text">Кто добавляет участников?</span>
+              <img class="faq__star" src="assets/img/ui/close-star.webp" alt="" width="48" height="48" aria-hidden="true">
+            </button>
+            <div class="faq__panel" id="faqPanel4" role="region" aria-labelledby="faqQuestion4">
+              <div class="faq__answer">
+                <p>Сейчас все участники уже распределены по номинациям. Если кого-то забыли добавить — напиши в наш телеграм-канал, ссылка есть в шапке и подвале сайта.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" type="button" aria-expanded="false" aria-controls="faqPanel5" id="faqQuestion5">
+              <span class="faq__question-text">Это официальная премия Winline SLAY?</span>
+              <img class="faq__star" src="assets/img/ui/close-star.webp" alt="" width="48" height="48" aria-hidden="true">
+            </button>
+            <div class="faq__panel" id="faqPanel5" role="region" aria-labelledby="faqQuestion5">
+              <div class="faq__answer">
+                <p>Нет. Это независимая локальная премия для друзей и сообщества САМПОРАБ. Мы просто очень любим этот вайб и сделали свою награду.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= КНОПКА «КУПИТЬ БИЛЕТ» ======================= -->
+  <button class="ticket-widget" type="button" data-ticket aria-label="Купить билет">
+    <span class="ticket-widget__frame">
+      <img class="ticket-widget__icon" src="assets/img/ui/ticket.webp" alt="" width="23" height="23">
+      <span class="ticket-widget__text">Купить билет</span>
+    </span>
+  </button>
+
+  <!-- ======================= ПОДВАЛ ======================= -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <a href="#top" class="brand-logo site-footer__logo" aria-label="САМПОРАБ — наверх">
+        <span class="brand-logo__word">САМПОРАБ</span>
+        <span class="brand-logo__dot" aria-hidden="true"></span>
+      </a>
+      <p class="site-footer__tagline">Локальная премия сообщества САМПОРАБ</p>
+      <h2 class="site-footer__title text-gradient">Следи за новостями</h2>
+
+      <div class="site-footer__socials">
+        <a class="site-footer__channel" data-link="telegram" href="https://t.me/samporab" target="_blank" rel="noopener noreferrer">Телеграм канал</a>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Навигация в подвале">
+        <a href="#about" class="site-footer__nav-link">О премии</a>
+        <a href="#nominations" class="site-footer__nav-link">Номинации</a>
+        <a href="#faq" class="site-footer__nav-link">Вопрос-ответ</a>
+      </nav>
+
+      <div class="site-footer__bottom">
+        <span>© <span data-year>2026</span> САМПОРАБ</span>
+        <span>Сделано для своих</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================= ОКНО ГОЛОСОВАНИЯ ======================= -->
+  <div class="vote-modal" id="voteModal" data-vote-modal aria-hidden="true">
+    <div class="vote-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="voteTitle" tabindex="-1" data-vote-dialog>
+      <section class="vote-head">
+        <div class="vote-head__bar">
+          <a href="#top" class="brand-logo brand-logo--small vote-head__logo" data-vote-home aria-label="САМПОРАБ — на главную">
+            <span class="brand-logo__word">САМПОРАБ</span>
+            <span class="brand-logo__dot" aria-hidden="true"></span>
+          </a>
+          <button class="vote-modal__close" type="button" data-vote-close aria-label="Закрыть голосование">
+            <img src="assets/img/ui/close-star.webp" alt="" width="40" height="40">
+          </button>
+        </div>
+
+        <div class="vote-head__main">
+          <div class="vote-head__copy">
+            <h2 class="vote-head__title text-gradient" id="voteTitle">
+              <span class="vote-head__title-line">Выбери участника в номинации</span>
+              <span class="vote-head__title-name" data-vote-title>«SAMPORAB KING»</span>
+            </h2>
+            <p class="vote-head__lead" data-vote-lead></p>
+            <button class="gem-button gem-button--stone vote-head__clear" type="button" data-vote-clear disabled>
+              <span class="gem-button__text">Отменить<br>выбор</span>
+            </button>
+          </div>
+
+          <div class="vote-head__icon-wrap" aria-hidden="true">
+            <span class="vote-head__icon-glow"></span>
+            <img class="vote-head__icon" data-vote-icon src="assets/img/icons/king.png" alt="" width="392" height="392">
+          </div>
+        </div>
+      </section>
+
+      <section class="vote-body" aria-label="Участники номинации">
+        <p class="vote-body__status" data-vote-status hidden></p>
+        <div class="vote-body__grid" data-vote-grid></div>
+      </section>
+    </div>
+  </div>
+
+  <!-- ======================= ПЛЕЕР ВИДЕО И ТРЕКОВ ======================= -->
+  <div class="media-modal" id="mediaModal" data-media-modal aria-hidden="true">
+    <div class="media-modal__backdrop" data-media-close></div>
+    <div class="media-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="mediaTitle" tabindex="-1" data-media-dialog>
+      <button class="media-modal__close" type="button" data-media-close aria-label="Закрыть плеер">
+        <img src="assets/img/ui/close-star.webp" alt="" width="40" height="40">
+      </button>
+      <p class="media-modal__kicker" data-media-kicker>САМПОРАБ · 2026</p>
+      <h2 class="media-modal__title text-gradient" id="mediaTitle" data-media-title></h2>
+      <div class="media-modal__stage" data-media-stage></div>
+    </div>
+  </div>
+
+  <!-- ======================= ОКНО «КУПИТЬ БИЛЕТ» ======================= -->
+  <div class="mini-modal" id="ticketModal" data-ticket-modal aria-hidden="true">
+    <div class="mini-modal__backdrop" data-ticket-close></div>
+    <div class="mini-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="ticketTitle" tabindex="-1" data-ticket-dialog>
+      <button class="mini-modal__close" type="button" data-ticket-close aria-label="Закрыть">
+        <img src="assets/img/ui/close-star.webp" alt="" width="40" height="40">
+      </button>
+      <p class="mini-modal__kicker">САМПОРАБ · 2026</p>
+      <h2 class="mini-modal__title text-gradient" id="ticketTitle">Купить билет</h2>
+      <p class="mini-modal__text" data-ticket-text>
+        Продажа билетов скоро откроется. Следи за анонсами в наших соцсетях — там появится
+        ссылка и все подробности. А пока поддержи любимых участников голосом!
+      </p>
+      <button class="gem-button mini-modal__ok" type="button" data-ticket-close>
+        <span class="gem-button__text">Понятно</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================= УВЕДОМЛЕНИЕ ======================= -->
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">Для голосования и отображения номинаций нужен включённый JavaScript.</div>
+  </noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Админ-панель — САМПОРАБ</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/admin.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body class="admin-body">
+
+  <header class="admin-header">
+    <a href="index.html" class="brand-logo admin-header__logo" aria-label="САМПОРАБ — на главную">
+      <span class="brand-logo__word">САМПОРАБ</span>
+      <span class="brand-logo__dot" aria-hidden="true"></span>
+    </a>
+    <div class="admin-header__title">Админ-панель</div>
+    <div class="admin-header__actions">
+      <a class="admin-header__link" href="index.html">Открыть сайт</a>
+    </div>
+  </header>
+
+  <!-- ======================= ВХОД ПО КОДУ ======================= -->
+  <main class="admin-gate" id="adminGate">
+    <div class="admin-gate__card">
+      <p class="section-kicker">Только для организаторов</p>
+      <h1 class="admin-gate__title text-gradient">Вход в админ-панель</h1>
+      <p class="admin-gate__text">Введите код доступа, чтобы увидеть, сколько голосов набрал каждый участник.</p>
+      <form class="admin-gate__form" id="adminLoginForm" novalidate>
+        <label class="admin-gate__label" for="adminCode">Код доступа</label>
+        <input class="admin-gate__input" id="adminCode" name="code" type="password" autocomplete="current-password" placeholder="••••••••••" required>
+        <p class="admin-gate__error" id="adminLoginError" role="alert" hidden></p>
+        <button class="gem-button admin-gate__submit" type="submit">
+          <span class="gem-button__text">Войти</span>
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <!-- ======================= ПАНЕЛЬ РЕЗУЛЬТАТОВ ======================= -->
+  <main class="admin-dashboard" id="adminDashboard" hidden>
+    <div class="admin-dashboard__inner">
+      <div class="admin-top">
+        <div>
+          <p class="section-kicker">САМПОРАБ · голосование</p>
+          <h1 class="admin-title text-gradient">Результаты голосования</h1>
+        </div>
+        <div class="admin-top__actions">
+          <button class="admin-btn admin-btn--primary" type="button" id="adminRefreshBtn">
+            <span class="admin-btn__icon" aria-hidden="true">↻</span>
+            <span>Обновить</span>
+          </button>
+          <button class="admin-btn" type="button" id="adminCsvBtn">Скачать CSV</button>
+          <button class="admin-btn" type="button" id="adminLogoutBtn">Выйти</button>
+        </div>
+      </div>
+
+      <div class="admin-stats" aria-label="Сводка">
+        <div class="admin-stat">
+          <span class="admin-stat__num text-gradient" id="statTotalVotes">—</span>
+          <span class="admin-stat__label">всего голосов</span>
+        </div>
+        <div class="admin-stat">
+          <span class="admin-stat__num text-gradient" id="statNominations">—</span>
+          <span class="admin-stat__label">номинаций</span>
+        </div>
+        <div class="admin-stat">
+          <span class="admin-stat__num text-gradient" id="statCandidates">—</span>
+          <span class="admin-stat__label">участников</span>
+        </div>
+        <div class="admin-stat">
+          <span class="admin-stat__num admin-stat__num--small" id="statUpdated">—</span>
+          <span class="admin-stat__label">обновлено</span>
+        </div>
+      </div>
+
+      <div class="admin-progress" id="adminProgress" hidden>
+        <div class="admin-progress__head">
+          <span id="adminProgressText">Загружаю голоса…</span>
+          <span id="adminProgressCount">0 / 0</span>
+        </div>
+        <div class="admin-progress__track"><span class="admin-progress__bar" id="adminProgressBar"></span></div>
+      </div>
+
+      <p class="admin-notice" id="adminNotice" hidden></p>
+
+      <div class="admin-results" id="adminResults" aria-live="polite"></div>
+
+      <p class="admin-footnote">
+        Голоса считаются онлайн через Abacus: итог = начисления − снятия. Страница обновляется автоматически
+        и показывает данные на момент загрузки. Если участник меняет выбор, его голос переносится с одного счётчика на другой.
+      </p>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
